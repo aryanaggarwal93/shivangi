@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For Shivangi ❤️</title>
+
+<style>
+
+body{
+margin:0;
+font-family:'Poppins', sans-serif;
+background:linear-gradient(135deg,#ff9a9e,#fad0c4);
+overflow:hidden;
+text-align:center;
+}
+
+.page{
+display:none;
+height:100vh;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+color:#fff;
+padding:20px;
+}
+
+.active{
+display:flex;
+}
+
+h1{
+font-size:2.5em;
+margin-bottom:20px;
+}
+
+p{
+font-size:1.2em;
+max-width:400px;
+}
+
+button{
+padding:10px 20px;
+border:none;
+border-radius:20px;
+background:#fff;
+color:#ff4d6d;
+font-weight:bold;
+cursor:pointer;
+margin-top:20px;
+}
+
+.accept{
+background:#00ffae;
+color:black;
+}
+
+.reject{
+background:#ff4d4d;
+color:white;
+}
+
+</style>
+
+</head>
+<body>
+
+<!-- Page 1 -->
+<div class="page active">
+<h1>Hi Shivangi 👀</h1>
+<p>Honestly… mujhe coding se zyada tum pasand ho 😅<br>
+Aur ye website sirf tumhare liye banayi hai ❤️</p>
+<button onclick="nextPage()">Next ➡️</button>
+</div>
+
+<!-- Page 2 -->
+<div class="page">
+<h1>Ek confession 🤫</h1>
+<p>Pehle socha ignore kar dunga…<br>
+Phir socha dost ban jaunga…<br>
+Phir realize hua…<br>
+Yaar mujhe toh tumse pyaar ho gaya 💀❤️</p>
+<button onclick="nextPage()">Next ➡️</button>
+</div>
+
+<!-- Page 3 -->
+<div class="page">
+<h1>Tum special kyun ho?</h1>
+<p>Kyuki tumhari smile Netflix se better hai 😌<br>
+Aur tumhari vibe… full dangerous hai 💙<br>
+Dil ko seedha hack kar diya tumne 💻❤️</p>
+<button onclick="nextPage()">Next ➡️</button>
+</div>
+
+<!-- Page 4 -->
+<div class="page">
+<h1>Sach bolu?</h1>
+<p>Main perfect nahi hu…<br>
+Thoda pagal hu 🤪<br>
+Thoda emotional hu…<br>
+Par jo bhi hu…<br>
+Sach me tumse bohot pyaar karta hu ❤️</p>
+<button onclick="nextPage()">Next ➡️</button>
+</div>
+
+<!-- Page 5 -->
+<div class="page">
+<h1>Romcom Moment 🎬</h1>
+<p>Agar ye movie hoti…<br>
+Toh main hero hota…<br>
+Aur tum meri heroine 💃<br>
+Aur end me…<br>
+Hum dono saath hote ❤️</p>
+<button onclick="nextPage()">Next ➡️</button>
+</div>
+
+<!-- Page 6 -->
+<div class="page">
+<h1>Final Question 💔❤️</h1>
+<p>Toh Shivangi…<br>
+Kya tum mere saath ek chance lena chahogi?<br>
+Main promise karta hu… boring nahi hone dunga 😌</p>
+
+<button class="accept" onclick="accept()">Accept 💖</button>
+<button class="reject" onclick="reject()">Reject 💔</button>
+
+</div>
+
+<script>
+
+let currentPage = 0;
+const pages = document.querySelectorAll(".page");
+
+function nextPage(){
+pages[currentPage].classList.remove("active");
+currentPage++;
+pages[currentPage].classList.add("active");
+}
+
+function accept(){
+alert("YAYYYY ❤️ Best decision of your life 😌");
+}
+
+function reject(){
+alert("Dil toot gaya 💔 but still… tum hamesha special rahogi ❤️");
+}
+
+</script>
+
+</body>
+</html>
